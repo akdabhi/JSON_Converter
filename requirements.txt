@@ -1,0 +1,20 @@
+# Web framework
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+
+# File upload support
+python-multipart==0.0.20
+
+# AI - Groq (100% FREE, no credit card needed)
+groq==0.13.1
+
+# PDF processing (render pages to images)
+PyMuPDF==1.25.1
+
+# Excel / CSV
+pandas==2.2.3
+openpyxl==3.1.5
+xlrd==2.0.1
+
+# Image
+Pillow==11.1.0
